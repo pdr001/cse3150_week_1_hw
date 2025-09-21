@@ -1,0 +1,10 @@
+math_program
+*.exe
+*.out
+*.o
+*.obj
+
+#pytest
+__pycache__/
+
+.pytest_cache/
